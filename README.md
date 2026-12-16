@@ -21,6 +21,12 @@ Test Accuracy: 99% (precision, recall and F1-score are 0.99 on 10,000 test image
 ## Sample Predictions
 ![Predictions](sample_predictions.png)
 
+## Live Demo App (Draw a Digit)
+Draw any digit with your mouse and the trained CNN predicts it in real time.
+```
+python draw_app.py
+```
+
 ## How to Run
 ```
 pip install tensorflow matplotlib scikit-learn numpy
